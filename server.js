@@ -210,6 +210,15 @@ app.post('/v1/prompts', upload.single('imageFile'), (req, res) => {
 
     db.prompts.unshift(newPrompt);
 
+    db.latestNotification = {
+      id: newPrompt.id,
+      title: '🎨 New AI Photo Edit Uploaded!',
+      body: `${newPrompt.categoryName}: Tap to view new AI photo edit prompt!`,
+      categoryName: newPrompt.categoryName,
+      imageUrl: newPrompt.imageUrl,
+      timestamp: Date.now()
+    };
+
     const catIdx = db.categories.findIndex((c) => c.id === newPrompt.categoryId);
     if (catIdx !== -1) {
       db.categories[catIdx].promptCount = (db.categories[catIdx].promptCount || 0) + 1;
