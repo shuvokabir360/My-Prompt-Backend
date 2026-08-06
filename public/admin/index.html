@@ -358,6 +358,28 @@
         </div>
       </div>
 
+      <!-- 2. Contact Us & App Support Settings Box -->
+      <div class="card">
+        <div class="card-title">⚙️ Contact Us & App Support Settings</div>
+        <div class="form-group">
+          <label>Support Email Address</label>
+          <input type="text" id="contactEmail" placeholder="balukasoft@gmail.com">
+        </div>
+        <div class="form-group">
+          <label>Contact Phone Number</label>
+          <input type="text" id="contactPhone" placeholder="+8801700000000">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Support Link</label>
+          <input type="text" id="contactWhatsapp" placeholder="https://wa.me/8801700000000">
+        </div>
+        <div class="form-group">
+          <label>Website Link</label>
+          <input type="text" id="contactWebsite" placeholder="https://sites.google.com/view/myprompt-ai-image-genaret/home">
+        </div>
+        <button class="btn-secondary" style="width: 100%; padding: 10px;" onclick="saveContactSettings()">💾 Save Contact Settings</button>
+      </div>
+
       <!-- 2. Upload / Edit Photo Prompt Form Column -->
       <div class="card">
         <div class="card-title">
@@ -696,10 +718,47 @@
       }
     });
 
+    async function loadContactSettings() {
+      try {
+        const res = await fetch('/v1/contact');
+        const data = await res.json();
+        if (data) {
+          document.getElementById('contactEmail').value = data.email || 'balukasoft@gmail.com';
+          document.getElementById('contactPhone').value = data.phone || '';
+          document.getElementById('contactWhatsapp').value = data.whatsapp || '';
+          document.getElementById('contactWebsite').value = data.website || 'https://sites.google.com/view/myprompt-ai-image-genaret/home';
+        }
+      } catch (err) {
+        console.error('Failed to load contact settings', err);
+      }
+    }
+
+    async function saveContactSettings() {
+      const email = document.getElementById('contactEmail').value;
+      const phone = document.getElementById('contactPhone').value;
+      const whatsapp = document.getElementById('contactWhatsapp').value;
+      const website = document.getElementById('contactWebsite').value;
+
+      try {
+        const res = await fetch('/v1/contact', {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, phone, whatsapp, website })
+        });
+        const data = await res.json();
+        if (data.success) {
+          alert('✅ Contact settings updated successfully!');
+        }
+      } catch (err) {
+        alert('Failed to save contact settings');
+      }
+    }
+
     // Load initial data
     loadCategories();
     loadPrompts();
     applyDefaultYtUrl();
+    loadContactSettings();
   </script>
 </body>
 </html>

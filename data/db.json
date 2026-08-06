@@ -310,5 +310,11 @@
     "updateUrl": "https://mypromptapp.com/download",
     "releaseNotes": "Performance improvements and new categories."
   },
-  "defaultYoutubeUrl": "#"
+  "defaultYoutubeUrl": "#",
+  "contactConfig": {
+    "email": "balukasoft@gmail.com",
+    "phone": "+8801700000000",
+    "whatsapp": "https://wa.me/8801700000000",
+    "website": "https://sites.google.com/view/myprompt-ai-image-genaret/home"
+  }
 }

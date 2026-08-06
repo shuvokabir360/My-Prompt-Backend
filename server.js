@@ -61,6 +61,32 @@ app.get('/', (req, res) => {
 
 // --- API ENDPOINTS ---
 
+// 0. Contact Config API Endpoints
+app.get('/v1/contact', (req, res) => {
+  const db = readDB();
+  res.json(db.contactConfig || {
+    email: 'balukasoft@gmail.com',
+    phone: '+8801700000000',
+    whatsapp: 'https://wa.me/8801700000000',
+    website: 'https://sites.google.com/view/myprompt-ai-image-genaret/home'
+  });
+});
+
+app.put('/v1/contact', (req, res) => {
+  const { email, phone, whatsapp, website } = req.body;
+  const db = readDB();
+
+  db.contactConfig = {
+    email: (email || '').trim() || 'balukasoft@gmail.com',
+    phone: (phone || '').trim() || '',
+    whatsapp: (whatsapp || '').trim() || '',
+    website: (website || '').trim() || 'https://sites.google.com/view/myprompt-ai-image-genaret/home'
+  };
+
+  writeDB(db);
+  res.json({ success: true, contactConfig: db.contactConfig });
+});
+
 // 1. GET /v1/categories
 app.get('/v1/categories', (req, res) => {
   const db = readDB();
