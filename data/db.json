@@ -1,0 +1,314 @@
+{
+  "categories": [
+    {
+      "id": "cat_trending",
+      "name": "Trending",
+      "iconName": "image",
+      "colorHex": "#3B82F6",
+      "promptCount": 51
+    },
+    {
+      "id": "cat_thumbnail",
+      "name": "Thumbnail",
+      "iconName": "image",
+      "colorHex": "#EF4444",
+      "promptCount": 45
+    },
+    {
+      "id": "cat_poster",
+      "name": "Poster",
+      "iconName": "writing",
+      "colorHex": "#8B5CF6",
+      "promptCount": 39
+    },
+    {
+      "id": "cat_ads_banner",
+      "name": "Ads Banner",
+      "iconName": "productivity",
+      "colorHex": "#10B981",
+      "promptCount": 32
+    },
+    {
+      "id": "cat_love",
+      "name": "Love",
+      "iconName": "image",
+      "colorHex": "#EC4899",
+      "promptCount": 42
+    },
+    {
+      "id": "cat_girls",
+      "name": "Girls",
+      "iconName": "image",
+      "colorHex": "#F43F5E",
+      "promptCount": 38
+    },
+    {
+      "id": "cat_boys",
+      "name": "Boys",
+      "iconName": "image",
+      "colorHex": "#06B6D4",
+      "promptCount": 29
+    },
+    {
+      "id": "cat_couple",
+      "name": "Couple",
+      "iconName": "fun",
+      "colorHex": "#F59E0B",
+      "promptCount": 36
+    }
+  ],
+  "prompts": [
+    {
+      "id": "p_1786018050588",
+      "title": "Trending AI Photo Edit",
+      "description": "",
+      "content": "A stylish cyberpunk portrait of a man wearing a dark hoodie and glowing cyan glasses, standing in a Tokyo neon city street at night, wet street reflections, vibrant cyan and blue neon bokeh background, 8k photographic AI render --ar 4:5 --v 6.0",
+      "categoryId": "cat_trending",
+      "categoryName": "Trending",
+      "imageUrl": "https://github.com/shuvokabir360/My-Prompt/blob/main/Gemini_Generated_Image_v9ujy1v9ujy1v9uj.png?raw=true",
+      "youtubeUrl": "#",
+      "viewsCount": 0,
+      "copyCount": 0,
+      "isFeatured": false,
+      "isTrending": true,
+      "tags": [
+        "Cinematic"
+      ],
+      "variables": [],
+      "createdAt": "2026-08-06"
+    },
+    {
+      "id": "p_1786017842403",
+      "title": "Poster AI Photo Edit",
+      "description": "",
+      "content": "make a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaeghmake a new hotel imaegh",
+      "categoryId": "cat_poster",
+      "categoryName": "Poster",
+      "imageUrl": "https://github.com/shuvokabir360/My-Prompt/blob/main/1745945977_Premier%20Villa%20With%20Pool-min-min.jpg?raw=true",
+      "youtubeUrl": "#",
+      "viewsCount": 0,
+      "copyCount": 0,
+      "isFeatured": false,
+      "isTrending": true,
+      "tags": [
+        "poster"
+      ],
+      "variables": [],
+      "createdAt": "2026-08-06"
+    },
+    {
+      "id": "p_1786015866659",
+      "title": "Couple AI Photo Edit",
+      "description": "",
+      "content": "[CINEMATIC EDIT]: A high-quality full-body photograph of the couple from image_0.png, re-imagined as a still frame from a professional cinematic film. They stand together in their village compound, bathed in the rich, warm, golden light of late afternoon (golden hour). The lighting creates subtle highlights on the woman's red saree and the man's sleeveless shirt, with soft, deep shadows that add texture and depth. The background foliage and buildings are rendered with a beautiful, soft bokeh, blurring them to draw focus to the subjects. The entire scene has a shallow depth of field and a fine film grain texture, emulating natural film stock. The color grading is intimate and warm, with enhanced contrast and saturation in the reds and natural greens. The composition is clean and focused, capturing a powerful, yet natural moment.",
+      "categoryId": "cat_couple",
+      "categoryName": "Couple",
+      "imageUrl": "https://github.com/shuvokabir360/My-Prompt/blob/main/Gemini_Generated_Image_h821uwh821uwh821.png?raw=true",
+      "youtubeUrl": "#",
+      "viewsCount": 0,
+      "copyCount": 0,
+      "isFeatured": false,
+      "isTrending": true,
+      "tags": [
+        "cuple",
+        "Cinematic",
+        "Colorfull"
+      ],
+      "variables": [],
+      "createdAt": "2026-08-06"
+    },
+    {
+      "id": "p_9",
+      "title": "High-Converting 3D Tech YouTube Thumbnail",
+      "description": "Bold 3D tech YouTube thumbnail prompt with glowing holographic screen pointing effect.",
+      "content": "A high-converting 3D YouTube thumbnail design showing a man pointing at a glowing holographic AI screen, dramatic lighting, vibrant neon blue and orange contrast, 8k render --ar 16:9 --v 6.0",
+      "categoryId": "cat_thumbnail",
+      "categoryName": "Thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 5210,
+      "copyCount": 2890,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "YouTube Thumbnail",
+        "3D Tech",
+        "Neon Contrast"
+      ],
+      "variables": [
+        "Subject Topic"
+      ],
+      "createdAt": "2026-08-05"
+    },
+    {
+      "id": "p_10",
+      "title": "Epic Hollywood Movie Fantasy Poster Concept",
+      "description": "Cinematic warrior movie poster concept with mountain peak sunset and lightning rays.",
+      "content": "An epic Hollywood movie poster concept featuring a warrior standing on a mountain peak at sunset with dark clouds, dramatic lightning and cinematic volumetric light rays, 8k resolution --ar 2:3 --v 6.0",
+      "categoryId": "cat_poster",
+      "categoryName": "Poster",
+      "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 4680,
+      "copyCount": 2410,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Movie Poster",
+        "Epic Fantasy",
+        "Volumetric Rays"
+      ],
+      "variables": [
+        "Movie Title"
+      ],
+      "createdAt": "2026-08-05"
+    },
+    {
+      "id": "p_11",
+      "title": "Luxury Product Commercial Ads Banner Stage",
+      "description": "Commercial product display banner with glowing neon podium floating in studio.",
+      "content": "A luxury product advertisement banner background with a glowing neon podium floating in dark studio, gold and cyan geometric accent lighting, 8k photographic commercial render --ar 16:9 --v 6.0",
+      "categoryId": "cat_ads_banner",
+      "categoryName": "Ads Banner",
+      "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 3940,
+      "copyCount": 1980,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Ads Banner",
+        "Product Display",
+        "Neon Podium"
+      ],
+      "variables": [
+        "Product Name"
+      ],
+      "createdAt": "2026-08-05"
+    },
+    {
+      "id": "p_7",
+      "title": "Art Studio Girl Canvas Painting Edit",
+      "description": "Pretty artist girl painting portrait artwork on canvas easel in art studio with warm lighting.",
+      "content": "A pretty artist girl painting portrait artwork on a canvas easel in a cozy art studio, warm natural lighting, soft background details, 8k photographic AI render --ar 4:5 --v 6.0",
+      "categoryId": "cat_girls",
+      "categoryName": "Girls",
+      "imageUrl": "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 3420,
+      "copyCount": 1890,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Artist Girl",
+        "Painting",
+        "Art Studio"
+      ],
+      "variables": [
+        "Dress Style"
+      ],
+      "createdAt": "2026-08-01"
+    },
+    {
+      "id": "p_5",
+      "title": "Cyberpunk RGB Gaming Chair Boy Setup",
+      "description": "Handsome man sitting in an RGB gaming chair with neon glowing monitors in dark gaming room.",
+      "content": "A high-end cinematic photo of a handsome man sitting in an RGB gaming chair in a gaming setup room with neon light monitors, detailed photographic quality --ar 4:5 --v 6.0",
+      "categoryId": "cat_boys",
+      "categoryName": "Boys",
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 4120,
+      "copyCount": 2150,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Gaming Setup",
+        "RGB Lights",
+        "Boys Portrait"
+      ],
+      "variables": [
+        "Lighting Color"
+      ],
+      "createdAt": "2026-08-02"
+    },
+    {
+      "id": "p_6",
+      "title": "Cozy Cafe Laptop Girl Portrait Edit",
+      "description": "Beautiful woman sitting in a warm cafe with laptop and coffee cup surrounded by soft bokeh lights.",
+      "content": "A beautiful woman sitting in a cozy warm cafe with a laptop and coffee cup, soft bokeh lights background, high detail photographic portrait --ar 4:5 --v 6.0",
+      "categoryId": "cat_girls",
+      "categoryName": "Girls",
+      "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800",
+      "youtubeUrl": "",
+      "viewsCount": 2980,
+      "copyCount": 1340,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Cafe Girl",
+        "Laptop",
+        "Bokeh Lights"
+      ],
+      "variables": [
+        "Cafe Interior"
+      ],
+      "createdAt": "2026-08-03"
+    },
+    {
+      "id": "p_8",
+      "title": "Sunny Park Checkered Plaid Shirt Boy Edit",
+      "description": "Handsome young man with glasses in stylish checkered shirt sitting outdoors in sunny green park.",
+      "content": "A handsome young man with glasses wearing a stylish checkered plaid shirt sitting outdoors in a green sunny park, high quality portrait photo --ar 4:5 --v 6.0",
+      "categoryId": "cat_boys",
+      "categoryName": "Boys",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 3150,
+      "copyCount": 1670,
+      "isFeatured": false,
+      "isTrending": true,
+      "tags": [
+        "Park Portrait",
+        "Checkered Shirt",
+        "Outdoor Boys"
+      ],
+      "variables": [
+        "Shirt Pattern"
+      ],
+      "createdAt": "2026-08-04"
+    },
+    {
+      "id": "p_1",
+      "title": "Cyberpunk Neon Red & Cyan Rim Light Portrait",
+      "description": "Ultra-detailed cinematic portrait of a male model with stylish hair and glasses in dual neon lighting.",
+      "content": "A high-end futuristic portrait of a handsome young man wearing black glasses, dark jacket, dramatic dual rim lighting in neon red and cyan, moody dark background with floating embers, 8k cinematic photo render --ar 4:5 --v 6.0 --style raw",
+      "categoryId": "cat_trending",
+      "categoryName": "Trending",
+      "imageUrl": "https://images.unsplash.com/photo-1563089145-599997674d42?w=800",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXQ",
+      "viewsCount": 2890,
+      "copyCount": 1420,
+      "isFeatured": true,
+      "isTrending": true,
+      "tags": [
+        "Neon Portrait",
+        "Cyan Red",
+        "Glasses"
+      ],
+      "variables": [
+        "Glasses Color",
+        "Lighting Tone"
+      ],
+      "createdAt": "2026-08-01"
+    }
+  ],
+  "appVersion": {
+    "version": "1.0.0",
+    "buildNumber": 1,
+    "forceUpdate": false,
+    "updateUrl": "https://mypromptapp.com/download",
+    "releaseNotes": "Performance improvements and new categories."
+  },
+  "defaultYoutubeUrl": "#"
+}
