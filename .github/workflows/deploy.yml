@@ -14,15 +14,6 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v3
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v3
-        with:
-          node-version: 18
-
-      - name: Install Dependencies
-        run: |
-          npm install --production
-
       - name: Create Restart Trigger
         run: |
           mkdir -p tmp
@@ -39,4 +30,5 @@ jobs:
           exclude: |
             **/.git*
             **/.git*/**
-            **/node_modules/.bin/**
+            **/node_modules/**
+            **/firebase-key.json
